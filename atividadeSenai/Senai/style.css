@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(54, 47, 47);
+    height: 120px;
+    border-radius: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    top: 0;
+    width: 100%;
+    position: sticky;
+    z-index: 9;
+    box-shadow: 5px 5px 10px #2e2e2e;
+    opacity: 0.9;
+    
+}
+body{
+    margin: 0;
+}
+header img{
+    width: 300px;
+    margin-left: 10%;
+   
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    color: white;
+    margin-right: 3%;
+    font-size: 25px;
+    font-family: sans-serif;
+    
+}
+main{
+    background: url(destaque.jpg) center center / cover;
+    height: 465px;
+}
+.menu{
+    width: 240px;
+    height: 150px;
+    background-color: white;
+    opacity: 0.7;
+    position: absolute;
+    bottom: 100px;
+    left: 150px;
+    font-family: sans-serif;
+    font-size: 14px;
+    border-radius: 10px;
+}
+span{
+    color: red;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    
+}
+.sla{
+    background-color: red;
+    border-radius: 5%;
+}
+
+ul .ani1:hover{
+    cursor: pointer;
+    transition: 1s;
+    transform: scale(1.2);
+}
+input:hover{
+    cursor: pointer;
+}
+input{
+    height: 25%;
+    width: 60%;
+    margin-left: 20%;
+}
+ul .ani2:hover{
+    cursor: pointer;
+    transition: 1s;
+    transform: scale(1.2);}
+ul .ani3:hover{
+    cursor: pointer;
+    transition: 1s;
+    transform: scale(1.2);
+}
+.sla:hover{
+    cursor: pointer;
+    transition: 1s;
+    transform: scale(1.2);
+}
+.fixed{
+    position: fixed;
+    left: 100%;
+    bottom: 1%;
+    margin-bottom: 60%;
+    transition: 0.89;
+}
+.fixed:hover{
+    cursor: pointer;
+    transform: scale(1.08);
+
+}
+section img{
+    height: 60%;
+    width: 50%;
+    border-radius: 5%;
+    margin-left: 25%;
+}
+h2{
+    text-align: center;  
+}
+
+p{
+    text-align: left;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.kkj{
+    display: flex;
+    flex-direction: column;
+}
+section img:hover{
+    transition: 1s;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+footer{
+        background-color: rgb(54, 47, 47);
+    height: 100%;
+    border-radius: 1%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+footer img{
+    width: 16%;
+    margin-left: 10%;
+}
+.abc1{
+    list-style: none;
+    margin-right: 10%;
+    color: white;
+    
+}
